@@ -106,7 +106,7 @@ function AddCart(cart, ...items) {
         cart.push(item.name);
     }
     globaltotal += totalprice; // global total added by the stuff in the cart
-    Math.round(globaltotal*100)/100; //pretty sure this stops the sum from being $-0.00????
+    Math.round(globaltotal*100)/100; //pretty sure this stops the sum from being $-0.00???? (don't think it works though???)
 
     return cart.join(", ") + " Total: $" + globaltotal;
 }
