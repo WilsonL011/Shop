@@ -1,2 +1,2 @@
 # Shop
-Repo for a shop.
+Ochen Tuffity Shop Repo 
